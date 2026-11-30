@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-11-29T15:34:05.776Z",
+  "fetched_at": "2026-11-30T19:14:03.981Z",
   "latestCommit": {
-    "sha": "47e2b993ea9fd0599ffca3f58588eb3fd5f474f2",
-    "message": "Signal tool stability with waitForToolsUntil() for user agent observations (#373)",
-    "date": "2026-11-24T03:10:44Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/47e2b993ea9fd0599ffca3f58588eb3fd5f474f2"
+    "sha": "fbd0012b77e8277498ff0172d9a66226542abbe5",
+    "message": "Improve waitForToolsUntil() example (#395)",
+    "date": "2026-11-29T19:26:10Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/fbd0012b77e8277498ff0172d9a66226542abbe5"
   },
   "files": {
     "index.bs": {
-      "hash": "a27a442b93371b41982513512bca6e6cd650b93e2655170543e6db052ceebafe",
+      "hash": "aba83494db3d95265456c349ca9db6bf1688441163c8028a83cad27f47a4837f",
       "exists": true,
-      "bytes": 110691
+      "bytes": 110702
     },
     "README.md": {
       "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
@@ -85,6 +85,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 134,
-  "openPRsCount": 134
+  "openIssuesCount": 136,
+  "openPRsCount": 136
 }
