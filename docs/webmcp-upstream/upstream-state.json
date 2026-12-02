@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-11-30T19:14:03.981Z",
+  "fetched_at": "2026-12-02T02:31:18.987Z",
   "latestCommit": {
-    "sha": "fbd0012b77e8277498ff0172d9a66226542abbe5",
-    "message": "Improve waitForToolsUntil() example (#395)",
-    "date": "2026-11-29T19:26:10Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/fbd0012b77e8277498ff0172d9a66226542abbe5"
+    "sha": "f23f4c290975d72c38c57f5b1fc35e5e5b202d28",
+    "message": "Track each waitForToolsUntil() call separately (#400)",
+    "date": "2026-12-01T19:23:54Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/f23f4c290975d72c38c57f5b1fc35e5e5b202d28"
   },
   "files": {
     "index.bs": {
-      "hash": "aba83494db3d95265456c349ca9db6bf1688441163c8028a83cad27f47a4837f",
+      "hash": "08d7a09ce2e4b04a9cb8243fdcaf21bcd50c7d8da0575e7394642de67661a1e3",
       "exists": true,
-      "bytes": 110702
+      "bytes": 110959
     },
     "README.md": {
       "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
