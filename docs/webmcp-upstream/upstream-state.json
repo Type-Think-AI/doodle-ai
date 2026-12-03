@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-02T02:31:18.987Z",
+  "fetched_at": "2026-12-03T07:22:26.747Z",
   "latestCommit": {
-    "sha": "f23f4c290975d72c38c57f5b1fc35e5e5b202d28",
-    "message": "Track each waitForToolsUntil() call separately (#400)",
-    "date": "2026-12-01T19:23:54Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/f23f4c290975d72c38c57f5b1fc35e5e5b202d28"
+    "sha": "75671168a83779c5bfdc9fcfda6b325ac88e3d29",
+    "message": "Introduce generic tool calling explainer (#375)",
+    "date": "2026-12-02T20:27:06Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/75671168a83779c5bfdc9fcfda6b325ac88e3d29"
   },
   "files": {
     "index.bs": {
@@ -85,6 +85,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 136,
-  "openPRsCount": 136
+  "openIssuesCount": 138,
+  "openPRsCount": 138
 }
