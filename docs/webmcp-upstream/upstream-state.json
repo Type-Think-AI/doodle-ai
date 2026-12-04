@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-03T07:22:26.747Z",
+  "fetched_at": "2026-12-04T14:51:30.243Z",
   "latestCommit": {
-    "sha": "75671168a83779c5bfdc9fcfda6b325ac88e3d29",
-    "message": "Introduce generic tool calling explainer (#375)",
-    "date": "2026-12-02T20:27:06Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/75671168a83779c5bfdc9fcfda6b325ac88e3d29"
+    "sha": "81a3bafbf572716076bf756628cc9ea9e0d589f5",
+    "message": "Fix editorial nits in index.bs (#396)",
+    "date": "2026-12-03T15:16:08Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/81a3bafbf572716076bf756628cc9ea9e0d589f5"
   },
   "files": {
     "index.bs": {
-      "hash": "08d7a09ce2e4b04a9cb8243fdcaf21bcd50c7d8da0575e7394642de67661a1e3",
+      "hash": "10eeaf9162fb7873e6a608e5839d581bb5648b0839a1787dd09e92490d32e633",
       "exists": true,
-      "bytes": 110959
+      "bytes": 110977
     },
     "README.md": {
       "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
@@ -85,6 +85,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 138,
-  "openPRsCount": 138
+  "openIssuesCount": 140,
+  "openPRsCount": 140
 }
