@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-04T14:51:30.243Z",
+  "fetched_at": "2026-12-05T15:38:19.286Z",
   "latestCommit": {
-    "sha": "81a3bafbf572716076bf756628cc9ea9e0d589f5",
-    "message": "Fix editorial nits in index.bs (#396)",
-    "date": "2026-12-03T15:16:08Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/81a3bafbf572716076bf756628cc9ea9e0d589f5"
+    "sha": "6e0eaa0ab201d1e93d6a42ee297e38ef4dcb6b59",
+    "message": "Default `exposedTo` to an empty sequence (#404)",
+    "date": "2026-12-04T17:20:18Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/6e0eaa0ab201d1e93d6a42ee297e38ef4dcb6b59"
   },
   "files": {
     "index.bs": {
-      "hash": "10eeaf9162fb7873e6a608e5839d581bb5648b0839a1787dd09e92490d32e633",
+      "hash": "7ac88a06fb8f7c9e901cea6b28e6795337b09afd8fb5284f0d909d0642e0e016",
       "exists": true,
-      "bytes": 110977
+      "bytes": 110944
     },
     "README.md": {
       "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
