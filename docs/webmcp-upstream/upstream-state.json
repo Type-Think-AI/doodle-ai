@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-05T15:38:19.286Z",
+  "fetched_at": "2026-12-06T15:39:54.561Z",
   "latestCommit": {
     "sha": "6e0eaa0ab201d1e93d6a42ee297e38ef4dcb6b59",
     "message": "Default `exposedTo` to an empty sequence (#404)",
