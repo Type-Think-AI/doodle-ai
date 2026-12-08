@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-06T15:39:54.561Z",
+  "fetched_at": "2026-12-08T18:27:29.368Z",
   "latestCommit": {
-    "sha": "6e0eaa0ab201d1e93d6a42ee297e38ef4dcb6b59",
-    "message": "Default `exposedTo` to an empty sequence (#404)",
-    "date": "2026-12-04T17:20:18Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/6e0eaa0ab201d1e93d6a42ee297e38ef4dcb6b59"
+    "sha": "818b5c0492a8a23a4ee8bc3d988416684a380f3f",
+    "message": "Throw when schemas and object input arguments JSON serialize to a non-Object string (#410)",
+    "date": "2026-12-08T10:52:16Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/818b5c0492a8a23a4ee8bc3d988416684a380f3f"
   },
   "files": {
     "index.bs": {
-      "hash": "7ac88a06fb8f7c9e901cea6b28e6795337b09afd8fb5284f0d909d0642e0e016",
+      "hash": "bdbac7ae2f389619bc7dba1fe5d2ea1a40760106ad26b84d0e8df67ffc76dc55",
       "exists": true,
-      "bytes": 110944
+      "bytes": 112166
     },
     "README.md": {
       "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
