@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-08T18:27:29.368Z",
+  "fetched_at": "2026-12-09T20:59:39.480Z",
   "latestCommit": {
     "sha": "818b5c0492a8a23a4ee8bc3d988416684a380f3f",
     "message": "Throw when schemas and object input arguments JSON serialize to a non-Object string (#410)",
