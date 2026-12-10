@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-09T20:59:39.480Z",
+  "fetched_at": "2026-12-10T22:44:57.099Z",
   "latestCommit": {
-    "sha": "818b5c0492a8a23a4ee8bc3d988416684a380f3f",
-    "message": "Throw when schemas and object input arguments JSON serialize to a non-Object string (#410)",
-    "date": "2026-12-08T10:52:16Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/818b5c0492a8a23a4ee8bc3d988416684a380f3f"
+    "sha": "1fb314bc5a3c1acdacc9ee43791354432b897941",
+    "message": "Add Opera to implementation status (#412)",
+    "date": "2026-12-10T13:56:00Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/1fb314bc5a3c1acdacc9ee43791354432b897941"
   },
   "files": {
     "index.bs": {
@@ -25,9 +25,9 @@
       "bytes": 10417
     },
     "implementation-status.md": {
-      "hash": "3ec70f24ffa198998c8b90a6eae8fecb743f45e027ed937a8e20203f789d38f4",
+      "hash": "44779a2965a2d4d1ceababad9f7ab730477f0363f3ada3f9262b9bc51b5c13a7",
       "exists": true,
-      "bytes": 3213
+      "bytes": 3636
     },
     "security-privacy-questionnaire.md": {
       "hash": "d1f83266e54a8c570ca3bc896a6fad1eff4cf4f967e2a9113e3c59ac0a24905d",
