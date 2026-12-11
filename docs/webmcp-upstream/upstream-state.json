@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-10T22:44:57.099Z",
+  "fetched_at": "2026-12-11T23:31:33.704Z",
   "latestCommit": {
     "sha": "1fb314bc5a3c1acdacc9ee43791354432b897941",
     "message": "Add Opera to implementation status (#412)",
