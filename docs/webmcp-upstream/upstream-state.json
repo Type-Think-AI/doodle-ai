@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-13T21:37:39.834Z",
+  "fetched_at": "2026-12-15T01:45:02.307Z",
   "latestCommit": {
-    "sha": "1fb314bc5a3c1acdacc9ee43791354432b897941",
-    "message": "Add Opera to implementation status (#412)",
-    "date": "2026-12-10T13:56:00Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/1fb314bc5a3c1acdacc9ee43791354432b897941"
+    "sha": "fe892a911b288eec5dd3248d584de62117f08522",
+    "message": "Introduce `ToolManager`, and move tool registration to it (#416)",
+    "date": "2026-12-14T19:25:19Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/fe892a911b288eec5dd3248d584de62117f08522"
   },
   "files": {
     "index.bs": {
-      "hash": "bdbac7ae2f389619bc7dba1fe5d2ea1a40760106ad26b84d0e8df67ffc76dc55",
+      "hash": "b63595162103cc6eae24aea79542fa4c8503ec6a08d2d9463df643790831649a",
       "exists": true,
-      "bytes": 112166
+      "bytes": 116292
     },
     "README.md": {
       "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
@@ -45,8 +45,7 @@
     "ModelContext",
     "ModelContextExecuteToolOptions",
     "ModelContextGetToolOptions",
-    "ModelContextRegisterToolOptions",
-    "ModelContextTool",
+    "NaturalLanguageProperties",
     "Tool",
     "ToolActivatedEvent",
     "ToolActivatedEventInit",
@@ -55,6 +54,9 @@
     "ToolCancelEventInit",
     "ToolExecuteCallback",
     "ToolExecuteCallbackOptions",
+    "ToolManager",
+    "ToolManagerRegisterToolOptions",
+    "ToolManagerTool",
     "annotations",
     "consequentialHint",
     "debugging",
@@ -67,6 +69,7 @@
     "inputSchema",
     "modelContext",
     "name",
+    "naturalLanguageProperties",
     "ontoolactivated",
     "ontoolcancel",
     "ontoolchange",
@@ -77,6 +80,7 @@
     "signal",
     "source",
     "title",
+    "toolManager",
     "toolName",
     "toolchange",
     "untrustedContentHint",
@@ -85,6 +89,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 141,
-  "openPRsCount": 141
+  "openIssuesCount": 139,
+  "openPRsCount": 139
 }
