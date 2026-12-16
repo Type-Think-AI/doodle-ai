@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-16T02:20:11.740Z",
+  "fetched_at": "2026-12-16T17:14:47.776Z",
   "latestCommit": {
-    "sha": "fe892a911b288eec5dd3248d584de62117f08522",
-    "message": "Introduce `ToolManager`, and move tool registration to it (#416)",
-    "date": "2026-12-14T19:25:19Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/fe892a911b288eec5dd3248d584de62117f08522"
+    "sha": "66c1f941c646779a24dcd29652e9dbb58fb0f51d",
+    "message": "Address review follow-ups from #416 (#417)",
+    "date": "2026-12-16T14:52:45Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/66c1f941c646779a24dcd29652e9dbb58fb0f51d"
   },
   "files": {
     "index.bs": {
-      "hash": "b63595162103cc6eae24aea79542fa4c8503ec6a08d2d9463df643790831649a",
+      "hash": "66d11e80f6b2e313f17ed29e1370053485f3f26b91cfc63b86f58d9f6f439b68",
       "exists": true,
-      "bytes": 116292
+      "bytes": 116769
     },
     "README.md": {
       "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
