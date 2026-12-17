@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-16T17:14:47.776Z",
+  "fetched_at": "2026-12-17T13:06:04.022Z",
   "latestCommit": {
-    "sha": "66c1f941c646779a24dcd29652e9dbb58fb0f51d",
-    "message": "Address review follow-ups from #416 (#417)",
-    "date": "2026-12-16T14:52:45Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/66c1f941c646779a24dcd29652e9dbb58fb0f51d"
+    "sha": "f93201d2b2ecf3aa9941d2384a4a050937877baa",
+    "message": "Explainer updates for `ToolManager` (#418)",
+    "date": "2026-12-16T17:29:03Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/f93201d2b2ecf3aa9941d2384a4a050937877baa"
   },
   "files": {
     "index.bs": {
@@ -15,24 +15,24 @@
       "bytes": 116769
     },
     "README.md": {
-      "hash": "6505e8a3ff7735775ae32f7530d56206ba61e06d8379f60ac1a659b2f231e66f",
+      "hash": "e2c92393210a59244fa856413bade751a4f0c278b8978e4e68437c640797d500",
       "exists": true,
-      "bytes": 37819
+      "bytes": 38642
     },
     "declarative-api-explainer.md": {
-      "hash": "4587c9f2540b673210c4eb0221d12ceda39496910dcdd6e649dc8ffa968bbd28",
+      "hash": "a4492705282358b6bcd99850f8a64315528d3c90bd21a6d0f396add9bf6ed2c5",
       "exists": true,
-      "bytes": 10417
+      "bytes": 10514
     },
     "implementation-status.md": {
-      "hash": "44779a2965a2d4d1ceababad9f7ab730477f0363f3ada3f9262b9bc51b5c13a7",
+      "hash": "c8ae1fdad5a7db3b864b535db5588ec124a508df668650168c58fa198fe88819",
       "exists": true,
-      "bytes": 3636
+      "bytes": 3624
     },
     "security-privacy-questionnaire.md": {
-      "hash": "d1f83266e54a8c570ca3bc896a6fad1eff4cf4f967e2a9113e3c59ac0a24905d",
+      "hash": "df349f471c4d54d483e1d1fd3a70906acfd30ae59e18a089f26e73a25e19a5b6",
       "exists": true,
-      "bytes": 9486
+      "bytes": 9489
     },
     "docs/service-workers.md": {
       "hash": "5a811973bee7c0c96e66a35990a0fe42d2547395698bd50b501da65e646b622a",
@@ -89,6 +89,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 139,
-  "openPRsCount": 139
+  "openIssuesCount": 141,
+  "openPRsCount": 141
 }
