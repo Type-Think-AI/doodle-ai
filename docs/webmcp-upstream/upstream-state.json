@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-17T13:06:04.022Z",
+  "fetched_at": "2026-12-18T12:46:27.961Z",
   "latestCommit": {
     "sha": "f93201d2b2ecf3aa9941d2384a4a050937877baa",
     "message": "Explainer updates for `ToolManager` (#418)",
