@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-18T12:46:27.961Z",
+  "fetched_at": "2026-12-19T12:08:58.769Z",
   "latestCommit": {
-    "sha": "f93201d2b2ecf3aa9941d2384a4a050937877baa",
-    "message": "Explainer updates for `ToolManager` (#418)",
-    "date": "2026-12-16T17:29:03Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/f93201d2b2ecf3aa9941d2384a4a050937877baa"
+    "sha": "66f20ac5360da4c46764437823fc7b7552aba109",
+    "message": "Explainer updates for `Tool#execute()` (#421)",
+    "date": "2026-12-18T18:32:01Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/66f20ac5360da4c46764437823fc7b7552aba109"
   },
   "files": {
     "index.bs": {
-      "hash": "66d11e80f6b2e313f17ed29e1370053485f3f26b91cfc63b86f58d9f6f439b68",
+      "hash": "dcfaf884cf8532b3bff15f394033d55c65d3299cf6c91eb098c0c2e2a4aa664d",
       "exists": true,
-      "bytes": 116769
+      "bytes": 116403
     },
     "README.md": {
-      "hash": "e2c92393210a59244fa856413bade751a4f0c278b8978e4e68437c640797d500",
+      "hash": "b40ca7e62d5700ca4ea9aee4df72c2af418786177179378f41d38c749260397f",
       "exists": true,
-      "bytes": 38642
+      "bytes": 38640
     },
     "declarative-api-explainer.md": {
-      "hash": "a4492705282358b6bcd99850f8a64315528d3c90bd21a6d0f396add9bf6ed2c5",
+      "hash": "aebdefb8626453db83ddc1fe69286648f5672020f4f2ab91aaa20a3eb87979c9",
       "exists": true,
-      "bytes": 10514
+      "bytes": 10503
     },
     "implementation-status.md": {
       "hash": "c8ae1fdad5a7db3b864b535db5588ec124a508df668650168c58fa198fe88819",
@@ -43,7 +43,6 @@
   "idlNames": [
     "Document",
     "ModelContext",
-    "ModelContextExecuteToolOptions",
     "ModelContextGetToolOptions",
     "NaturalLanguageProperties",
     "Tool",
@@ -54,6 +53,7 @@
     "ToolCancelEventInit",
     "ToolExecuteCallback",
     "ToolExecuteCallbackOptions",
+    "ToolExecuteOptions",
     "ToolManager",
     "ToolManagerRegisterToolOptions",
     "ToolManagerTool",
@@ -62,7 +62,6 @@
     "debugging",
     "description",
     "execute",
-    "executeTool",
     "exposedTo",
     "fromOrigins",
     "getTools",
@@ -89,6 +88,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 141,
-  "openPRsCount": 141
+  "openIssuesCount": 142,
+  "openPRsCount": 142
 }
