@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-19T12:08:58.769Z",
+  "fetched_at": "2026-12-20T12:18:06.325Z",
   "latestCommit": {
     "sha": "66f20ac5360da4c46764437823fc7b7552aba109",
     "message": "Explainer updates for `Tool#execute()` (#421)",
