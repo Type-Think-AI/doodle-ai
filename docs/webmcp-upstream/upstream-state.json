@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-21T15:23:28.782Z",
+  "fetched_at": "2026-12-22T14:01:13.320Z",
   "latestCommit": {
     "sha": "66f20ac5360da4c46764437823fc7b7552aba109",
     "message": "Explainer updates for `Tool#execute()` (#421)",
@@ -88,6 +88,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 142,
-  "openPRsCount": 142
+  "openIssuesCount": 143,
+  "openPRsCount": 143
 }
