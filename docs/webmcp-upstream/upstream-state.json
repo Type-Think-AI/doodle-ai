@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-22T14:01:13.320Z",
+  "fetched_at": "2026-12-23T13:49:43.651Z",
   "latestCommit": {
-    "sha": "66f20ac5360da4c46764437823fc7b7552aba109",
-    "message": "Explainer updates for `Tool#execute()` (#421)",
-    "date": "2026-12-18T18:32:01Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/66f20ac5360da4c46764437823fc7b7552aba109"
+    "sha": "8364133a78df95db7ed9d0a8b0714757b1a4e631",
+    "message": "Ignore a tool's response if serializing it makes the document inactive (#429)",
+    "date": "2026-12-22T15:48:51Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/8364133a78df95db7ed9d0a8b0714757b1a4e631"
   },
   "files": {
     "index.bs": {
-      "hash": "dcfaf884cf8532b3bff15f394033d55c65d3299cf6c91eb098c0c2e2a4aa664d",
+      "hash": "e2faf97b51e8563c63fea0a59a4d552beca843a9c097d9eec2ab58bdaed2a1dc",
       "exists": true,
-      "bytes": 116403
+      "bytes": 117216
     },
     "README.md": {
       "hash": "b40ca7e62d5700ca4ea9aee4df72c2af418786177179378f41d38c749260397f",
@@ -88,6 +88,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 143,
-  "openPRsCount": 143
+  "openIssuesCount": 144,
+  "openPRsCount": 144
 }
