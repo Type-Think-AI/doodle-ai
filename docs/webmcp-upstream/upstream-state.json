@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-23T13:49:43.651Z",
+  "fetched_at": "2026-12-24T13:54:06.939Z",
   "latestCommit": {
-    "sha": "8364133a78df95db7ed9d0a8b0714757b1a4e631",
-    "message": "Ignore a tool's response if serializing it makes the document inactive (#429)",
-    "date": "2026-12-22T15:48:51Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/8364133a78df95db7ed9d0a8b0714757b1a4e631"
+    "sha": "33c77fa7c2a20c1fec95dfae0eb287041d5b7980",
+    "message": "Rename exposedTo to exposedToOrigins and compositionUnderAncestors to composedUnderAncestorOrigins (#439)",
+    "date": "2026-12-24T00:01:56Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/33c77fa7c2a20c1fec95dfae0eb287041d5b7980"
   },
   "files": {
     "index.bs": {
-      "hash": "e2faf97b51e8563c63fea0a59a4d552beca843a9c097d9eec2ab58bdaed2a1dc",
+      "hash": "079f7852df6bba232d3f6117b3af82decc589b687711f06a694cd4362bdb67c5",
       "exists": true,
-      "bytes": 117216
+      "bytes": 159842
     },
     "README.md": {
-      "hash": "b40ca7e62d5700ca4ea9aee4df72c2af418786177179378f41d38c749260397f",
+      "hash": "0993ffbadc2a7c96c27eb573e3d0f93ba23b8797ea94090bb13c802a717140d0",
       "exists": true,
-      "bytes": 38640
+      "bytes": 41272
     },
     "declarative-api-explainer.md": {
-      "hash": "aebdefb8626453db83ddc1fe69286648f5672020f4f2ab91aaa20a3eb87979c9",
+      "hash": "0810e11161ee89bb6bdc6d93b45e3521b4980c7981f36d8cb4c2ca0c2d6694f9",
       "exists": true,
-      "bytes": 10503
+      "bytes": 10499
     },
     "implementation-status.md": {
-      "hash": "c8ae1fdad5a7db3b864b535db5588ec124a508df668650168c58fa198fe88819",
+      "hash": "089d273486f0e8d77ab6b022d423314877dd2c4bf438bb759e077752c4ab6002",
       "exists": true,
-      "bytes": 3624
+      "bytes": 3630
     },
     "security-privacy-questionnaire.md": {
-      "hash": "df349f471c4d54d483e1d1fd3a70906acfd30ae59e18a089f26e73a25e19a5b6",
+      "hash": "ad45d69db37ecef16ecd8caf3f12d9f39f4eae9d35f03b4f10b02f8e95aa2696",
       "exists": true,
-      "bytes": 9489
+      "bytes": 11111
     },
     "docs/service-workers.md": {
       "hash": "5a811973bee7c0c96e66a35990a0fe42d2547395698bd50b501da65e646b622a",
@@ -41,53 +41,48 @@
     }
   },
   "idlNames": [
-    "Document",
-    "ModelContext",
-    "ModelContextGetToolOptions",
     "NaturalLanguageProperties",
     "Tool",
-    "ToolActivatedEvent",
-    "ToolActivatedEventInit",
     "ToolAnnotations",
-    "ToolCancelEvent",
-    "ToolCancelEventInit",
+    "ToolAudience",
+    "ToolEffect",
     "ToolExecuteCallback",
     "ToolExecuteCallbackOptions",
     "ToolExecuteOptions",
+    "ToolExecutionError",
     "ToolManager",
     "ToolManagerRegisterToolOptions",
     "ToolManagerTool",
+    "ToolOutputTrust",
+    "ToolSource",
+    "ToolSourceOptions",
     "annotations",
-    "consequentialHint",
-    "debugging",
+    "audienceHint",
+    "cause",
+    "composedUnderAncestorOrigins",
     "description",
+    "effectHint",
     "execute",
-    "exposedTo",
+    "exposedToOrigins",
     "fromOrigins",
-    "getTools",
     "inputSchema",
-    "modelContext",
     "name",
     "naturalLanguageProperties",
-    "ontoolactivated",
-    "ontoolcancel",
-    "ontoolchange",
+    "onchange",
     "origin",
     "outputSchema",
-    "readOnlyHint",
+    "outputTrustHint",
     "registerTool",
     "signal",
     "source",
     "title",
     "toolManager",
-    "toolName",
-    "toolchange",
-    "untrustedContentHint",
+    "tools",
     "waitForToolsUntil"
   ],
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 144,
-  "openPRsCount": 144
+  "openIssuesCount": 123,
+  "openPRsCount": 123
 }
