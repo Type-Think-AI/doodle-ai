@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-28T16:40:29.384Z",
+  "fetched_at": "2026-12-29T15:01:04.954Z",
   "latestCommit": {
     "sha": "33c77fa7c2a20c1fec95dfae0eb287041d5b7980",
     "message": "Rename exposedTo to exposedToOrigins and compositionUnderAncestors to composedUnderAncestorOrigins (#439)",
