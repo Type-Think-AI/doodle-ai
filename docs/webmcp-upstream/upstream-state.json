@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-29T15:01:04.954Z",
+  "fetched_at": "2026-12-30T14:20:14.580Z",
   "latestCommit": {
-    "sha": "33c77fa7c2a20c1fec95dfae0eb287041d5b7980",
-    "message": "Rename exposedTo to exposedToOrigins and compositionUnderAncestors to composedUnderAncestorOrigins (#439)",
-    "date": "2026-12-24T00:01:56Z",
-    "url": "https://github.com/webmachinelearning/webmcp/commit/33c77fa7c2a20c1fec95dfae0eb287041d5b7980"
+    "sha": "3fc5d8c627b0d97cdc3ef4bba6110aa69487b97e",
+    "message": "Update issue for composed tool set",
+    "date": "2026-12-29T22:54:52Z",
+    "url": "https://github.com/webmachinelearning/webmcp/commit/3fc5d8c627b0d97cdc3ef4bba6110aa69487b97e"
   },
   "files": {
     "index.bs": {
-      "hash": "079f7852df6bba232d3f6117b3af82decc589b687711f06a694cd4362bdb67c5",
+      "hash": "4e45880916c2e1c0249419bb9e487ead7ba6a50ab67560b5e8f7d76f0fcb5f66",
       "exists": true,
-      "bytes": 159842
+      "bytes": 159061
     },
     "README.md": {
-      "hash": "0993ffbadc2a7c96c27eb573e3d0f93ba23b8797ea94090bb13c802a717140d0",
+      "hash": "6f28368c1de2aa4a0d56f161a2ce7848c3c17f9079c5e0ec24e3dd99280c6a60",
       "exists": true,
-      "bytes": 41272
+      "bytes": 41061
     },
     "declarative-api-explainer.md": {
       "hash": "0810e11161ee89bb6bdc6d93b45e3521b4980c7981f36d8cb4c2ca0c2d6694f9",
@@ -30,9 +30,9 @@
       "bytes": 3630
     },
     "security-privacy-questionnaire.md": {
-      "hash": "ad45d69db37ecef16ecd8caf3f12d9f39f4eae9d35f03b4f10b02f8e95aa2696",
+      "hash": "95497fcb2817e3212a7e1bc51671cc7a61a717c77d89ad1408652ed7bcc25563",
       "exists": true,
-      "bytes": 11111
+      "bytes": 10991
     },
     "docs/service-workers.md": {
       "hash": "5a811973bee7c0c96e66a35990a0fe42d2547395698bd50b501da65e646b622a",
@@ -51,7 +51,6 @@
     "ToolExecuteOptions",
     "ToolExecutionError",
     "ToolManager",
-    "ToolManagerRegisterToolOptions",
     "ToolManagerTool",
     "ToolOutputTrust",
     "ToolSource",
@@ -83,6 +82,6 @@
   "latestTag": null,
   "releaseCount": 0,
   "releases": [],
-  "openIssuesCount": 124,
-  "openPRsCount": 124
+  "openIssuesCount": 125,
+  "openPRsCount": 125
 }
