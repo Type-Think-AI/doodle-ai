@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "upstream": "webmachinelearning/webmcp",
-  "fetched_at": "2026-12-31T14:32:45.601Z",
+  "fetched_at": "2027-01-01T14:57:54.066Z",
   "latestCommit": {
     "sha": "3fc5d8c627b0d97cdc3ef4bba6110aa69487b97e",
     "message": "Update issue for composed tool set",
